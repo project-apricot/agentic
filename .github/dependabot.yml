@@ -28,6 +28,9 @@ updates:
         patterns:
           - "ApricotFramework.*"
     ignore:
+      - dependency-name: "Microsoft.Extensions.*"
+        update-types:
+          - "version-update:semver-major"
       - dependency-name: "xunit*"
       - dependency-name: "Microsoft.AspNetCore.TestHost"
       - dependency-name: "Microsoft.NET.Test.Sdk"
